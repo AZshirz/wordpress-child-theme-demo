@@ -1,30 +1,30 @@
 # Project Progress
 
-**Current phase:** Not started
-**Last completed:** —
-**Next action:** Setup — create LocalWP site, init git, scaffold child theme
+**Current phase:** Phase 3 (Resources / FAQ)
+**Last completed:** Phase 2 complete — staff directory built, tested, and committed
+**Next action:** Register faq CPT and build the Resources page template with accordion
 
 ---
 
 ## Phase 1: Setup
-- [ ] Create LocalWP site with Twenty Twenty-Four
-- [ ] Initialize git repository
-- [ ] Scaffold child theme (style.css, functions.php, theme.json)
-- [ ] Activate child theme in WP Admin
-- [ ] Verify parent theme styles still render correctly
-- [ ] Initial commit
+- [x] Create LocalWP site with Twenty Twenty-Four
+- [x] Initialize git repository
+- [x] Scaffold child theme (style.css, functions.php, theme.json)
+- [x] Activate child theme in WP Admin
+- [x] Verify parent theme styles still render correctly
+- [x] Initial commit
 
 ## Phase 2: Staff Directory (Custom Post Type + Template)
-- [ ] Register `staff_member` custom post type in inc/cpt-staff.php
-- [ ] Register custom meta fields (job title, department)
-- [ ] Include cpt-staff.php from functions.php
-- [ ] Create 6-8 sample staff members via WP Admin
-- [ ] Create page-staff-directory.php template
-- [ ] Build responsive card grid (1 col mobile / 2 col tablet / 3 col desktop)
-- [ ] Implement department filtering in js/staff-filter.js
-- [ ] Add ARIA labels to filter controls
-- [ ] Test keyboard navigation (Tab through cards and filters)
-- [ ] Test responsive breakpoints
+- [x] Register `staff_member` custom post type in inc/cpt-staff.php
+- [x] Register custom meta fields (job title, department)
+- [x] Include cpt-staff.php from functions.php
+- [x] Create 6-8 sample staff members via WP Admin
+- [x] Create page-staff-directory.php template
+- [x] Build responsive card grid (1 col mobile / 2 col tablet / 3 col desktop)
+- [x] Implement department filtering in js/staff-filter.js
+- [x] Add ARIA labels to filter controls
+- [x] Test keyboard navigation (Tab through cards and filters)
+- [x] Test responsive breakpoints
 - [ ] Commit
 
 ## Phase 3: Resources / FAQ (Custom Post Type + Accordion)

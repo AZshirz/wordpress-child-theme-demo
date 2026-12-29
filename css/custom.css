@@ -1,0 +1,120 @@
+/* ============================================================
+   Staff Directory
+   ============================================================ */
+
+.staff-directory__inner {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 2rem 1rem;
+}
+
+.staff-filter {
+	margin-bottom: 2rem;
+}
+
+.staff-filter__label {
+	display: block;
+	margin-bottom: 0.5rem;
+	font-weight: 600;
+}
+
+.staff-filter__select {
+	padding: 0.5rem 1rem;
+	font-size: 1rem;
+	border: 2px solid #767676;
+	border-radius: 4px;
+	background-color: #fff;
+	min-width: 220px;
+}
+
+.staff-filter__select:focus {
+	outline: 3px solid #005fcc;
+	outline-offset: 2px;
+}
+
+/* Responsive grid: 1 col → 2 col → 3 col */
+.staff-grid {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 1.5rem;
+}
+
+@media ( min-width: 600px ) {
+	.staff-grid {
+		grid-template-columns: repeat( 2, 1fr );
+	}
+}
+
+@media ( min-width: 960px ) {
+	.staff-grid {
+		grid-template-columns: repeat( 3, 1fr );
+	}
+}
+
+.staff-card {
+	border: 1px solid #ddd;
+	border-radius: 8px;
+	overflow: hidden;
+	background: #fff;
+	display: flex;
+	flex-direction: column;
+}
+
+.staff-card__photo img {
+	width: 100%;
+	height: auto;
+	display: block;
+	aspect-ratio: 1 / 1;
+	object-fit: cover;
+}
+
+.staff-card__placeholder {
+	width: 100%;
+	aspect-ratio: 1 / 1;
+	background: #e0e0e0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 3rem;
+	font-weight: 700;
+	color: #555;
+}
+
+.staff-card__info {
+	padding: 1rem;
+}
+
+.staff-card__name {
+	font-size: 1.25rem;
+	margin: 0 0 0.25rem;
+}
+
+.staff-card__title {
+	margin: 0 0 0.25rem;
+	color: #444;
+}
+
+.staff-card__department {
+	margin: 0 0 0.75rem;
+	font-size: 0.875rem;
+	color: #666;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.03em;
+}
+
+.staff-card__bio {
+	font-size: 0.9375rem;
+	color: #333;
+}
+
+.staff-card__bio p {
+	margin: 0;
+}
+
+.staff-grid__no-results {
+	grid-column: 1 / -1;
+	text-align: center;
+	padding: 2rem;
+	color: #555;
+}

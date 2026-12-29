@@ -25,7 +25,7 @@ Build a responsive, accessible WordPress child theme with custom page templates,
 - Prefer reusable components over duplicated code.
 - No third-party JS libraries. Vanilla JavaScript only.
 - Keep PHP, JavaScript, and CSS in organized, separate files.
-- This is a hybrid theme: Twenty Twenty-Four is a block theme, but this child theme uses classic PHP page templates (`.php` files in `templates/`) for custom pages. WordPress needs `get_header()` / `get_footer()` calls in each template, and `functions.php` must add classic theme support (`add_theme_support('block-template-parts')`) so the block editor and PHP templates coexist. All dynamic content comes from Custom Post Types queried via `WP_Query` — no hardcoded HTML content.
+- This is a hybrid theme: Twenty Twenty-Four is a block theme, but this child theme uses PHP for custom page templates. Each custom template has two parts: (1) a stub HTML file in `templates/` so the block editor template picker shows the name, and (2) a PHP file in the theme root with the actual rendering logic. The `template_include` filter in `functions.php` swaps the HTML stub for the PHP file on the front end. Register new templates in `theme.json` under `customTemplates` and add a mapping entry in the `$php_templates` array in `twentytwentyfour_child_load_php_template()`. Use `get_page_template_slug() === 'page-slug-name'` (no extension) when checking the active template. Each PHP template calls `get_header()` / `get_footer()`. All dynamic content comes from Custom Post Types queried via `WP_Query` — no hardcoded HTML content.
 
 ## Architecture
 
@@ -34,10 +34,13 @@ twentytwentyfour-child/
 ├── style.css                    # Child theme header + custom styles
 ├── functions.php                # Enqueue styles, register CPTs, patterns, form handler
 ├── theme.json                   # Extends parent theme.json
+├── page-staff-directory.php     # Staff directory PHP rendering (queries staff_member CPT)
+├── page-resources.php           # Resources/FAQ PHP rendering (queries faq CPT)
+├── page-contact.php             # Contact form PHP rendering (server-side validation)
 ├── templates/
-│   ├── page-staff-directory.php # Staff directory (queries staff_member CPT)
-│   ├── page-resources.php       # Resources/FAQ (queries faq CPT)
-│   └── page-contact.php         # Contact form with server-side validation
+│   ├── page-staff-directory.html  # Block editor stub — registers in template picker
+│   ├── page-resources.html        # Block editor stub
+│   └── page-contact.html          # Block editor stub
 ├── inc/
 │   ├── cpt-staff.php            # staff_member CPT + meta registration
 │   ├── cpt-faq.php              # faq CPT registration
