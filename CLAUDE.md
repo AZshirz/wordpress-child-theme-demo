@@ -1,0 +1,80 @@
+# Project Instructions
+
+## Project
+WordPress child theme portfolio project demonstrating CMS customization, PHP, JavaScript, HTML/CSS, accessibility, and responsive design.
+
+- **Parent theme:** Twenty Twenty-Four
+- **Text domain:** twentytwentyfour-child
+- **Local environment:** LocalWP
+- **Repository:** wordpress-child-theme-demo
+- **Theme type:** Hybrid (block theme parent with classic PHP page templates in the child theme)
+
+## Primary Objective
+Build a responsive, accessible WordPress child theme with custom page templates, custom post types, reusable block patterns, and testing documentation — targeting a federal Web Specialist position that emphasizes CMS development, Section 508/WCAG 2.1 AA compliance, and secure web development.
+
+## Development Guidelines
+- Follow WordPress coding standards (PHP, JS, CSS).
+- Use semantic HTML. Prefer native HTML elements over ARIA when possible.
+- Follow WCAG 2.1 AA and Section 508 accessibility principles.
+- Ensure full keyboard accessibility (Tab, Enter, Space — NOT arrow keys for accordions/disclosure buttons).
+- Use responsive layouts (mobile-first: single column → 2 col tablet → 3 col desktop).
+- Escape all output (`esc_html()`, `esc_attr()`, `esc_url()`). Sanitize all input.
+- Use WordPress nonces for form submissions.
+- Use WordPress APIs (WP_Query, register_post_type, register_block_pattern, wp_enqueue_*) — do not reinvent existing functionality.
+- Do NOT hardcode content that should be editable through the WordPress admin. Use Custom Post Types for structured content (staff members, FAQs).
+- Prefer reusable components over duplicated code.
+- No third-party JS libraries. Vanilla JavaScript only.
+- Keep PHP, JavaScript, and CSS in organized, separate files.
+- This is a hybrid theme: Twenty Twenty-Four is a block theme, but this child theme uses classic PHP page templates (`.php` files in `templates/`) for custom pages. WordPress needs `get_header()` / `get_footer()` calls in each template, and `functions.php` must add classic theme support (`add_theme_support('block-template-parts')`) so the block editor and PHP templates coexist. All dynamic content comes from Custom Post Types queried via `WP_Query` — no hardcoded HTML content.
+
+## Architecture
+
+```
+twentytwentyfour-child/
+├── style.css                    # Child theme header + custom styles
+├── functions.php                # Enqueue styles, register CPTs, patterns, form handler
+├── theme.json                   # Extends parent theme.json
+├── templates/
+│   ├── page-staff-directory.php # Staff directory (queries staff_member CPT)
+│   ├── page-resources.php       # Resources/FAQ (queries faq CPT)
+│   └── page-contact.php         # Contact form with server-side validation
+├── inc/
+│   ├── cpt-staff.php            # staff_member CPT + meta registration
+│   ├── cpt-faq.php              # faq CPT registration
+│   └── form-handler.php         # Contact form processing (nonce, sanitize, validate)
+├── patterns/
+│   ├── alert-banner.php         # Dismissable alert banner pattern
+│   └── bilingual-toggle.php     # EN/other language content toggle pattern
+├── js/
+│   ├── staff-filter.js          # Department filtering for staff directory
+│   ├── accordion.js             # FAQ accordion (disclosure button pattern)
+│   ├── form-validation.js       # Client-side form validation
+│   ├── alert-banner.js          # Banner dismiss + localStorage persistence
+│   └── bilingual-toggle.js      # Language switching logic
+├── css/
+│   └── custom.css               # All custom styles (imported via style.css or enqueued)
+├── assets/
+│   └── images/                  # Placeholder staff photos if needed
+├── TASKS.md
+└── README.md
+```
+
+## Custom Post Types
+- **staff_member**: Name, job title, department (taxonomy or meta), profile photo (featured image), optional bio. Queried by Staff Directory template.
+- **faq**: Question (title), answer (content), category/topic (taxonomy or meta). Queried by Resources template.
+
+## Development Workflow
+1. Read this file before making changes.
+2. Check TASKS.md for current progress.
+3. Work on one feature at a time.
+4. Test changes before marking tasks complete.
+5. Update TASKS.md after completing work.
+6. Commit after each completed feature.
+7. Never claim a test passed unless it was actually run.
+
+## Important Rules
+- Do not make unrelated changes when working on a feature.
+- Explain significant architectural decisions in code comments.
+- Ask before introducing external dependencies.
+- Preserve existing functionality when modifying components.
+- When editing files, provide only the changed code — not the entire file — unless creating a new file.
