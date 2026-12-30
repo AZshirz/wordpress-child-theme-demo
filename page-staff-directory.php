@@ -32,6 +32,14 @@ if ( $staff_query->have_posts() ) {
 	<div class="staff-directory__inner">
 		<h1><?php the_title(); ?></h1>
 
+		<?php
+		// Render any block editor content added to this page (e.g. patterns).
+		$page_content = apply_filters( 'the_content', get_post()->post_content );
+		if ( trim( $page_content ) ) {
+			echo $page_content;
+		}
+		?>
+
 		<?php if ( ! empty( $departments ) ) : ?>
 		<nav class="staff-filter" aria-label="Filter staff by department">
 			<label for="staff-department-filter" class="staff-filter__label">Filter by department:</label>

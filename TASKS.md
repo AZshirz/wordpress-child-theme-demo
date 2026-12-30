@@ -1,8 +1,8 @@
 # Project Progress
 
-**Current phase:** Phase 5 (Reusable Block Patterns)
-**Last completed:** Phase 4.5 complete — Playwright E2E tests passing across 3 browsers
-**Next action:** Build alert banner and bilingual toggle block patterns
+**Current phase:** Phase 6 (Testing & Documentation)
+**Last completed:** Phase 5 — alert banner and bilingual toggle block patterns
+**Next action:** Lighthouse, axe/WAVE audits, README, final commit, push to GitHub
 
 ---
 
@@ -25,7 +25,7 @@
 - [x] Add ARIA labels to filter controls
 - [x] Test keyboard navigation (Tab through cards and filters)
 - [x] Test responsive breakpoints
-- [ ] Commit
+- [x] Commit
 
 ## Phase 3: Resources / FAQ (Custom Post Type + Accordion)
 - [x] Register `faq` custom post type in inc/cpt-faq.php
@@ -60,16 +60,17 @@
 - [x] Commit
 
 ## Phase 5: Reusable Block Patterns
-- [ ] Register alert banner pattern in patterns/alert-banner.php
-- [ ] Alert: dismissable, keyboard-accessible close button, localStorage persistence
-- [ ] Alert: editor can customize message text
-- [ ] Implement js/alert-banner.js
-- [ ] Register bilingual toggle pattern in patterns/bilingual-toggle.php
-- [ ] Toggle: proper lang="" attributes on content blocks
-- [ ] Toggle: ARIA toggle button, screen reader announces language change
-- [ ] Implement js/bilingual-toggle.js
-- [ ] Test both patterns added via block editor
-- [ ] Commit
+- [x] Register alert banner pattern in patterns/alert-banner.php
+- [x] Alert: dismissable, keyboard-accessible close button, localStorage persistence
+- [x] Alert: editor can customize message text
+- [x] Implement js/alert-banner.js
+- [x] Register bilingual toggle pattern in patterns/bilingual-toggle.php
+- [x] Toggle: proper lang="" attributes on content blocks
+- [x] Toggle: ARIA toggle button, screen reader announces language change
+- [x] Implement js/bilingual-toggle.js
+- [x] Test both patterns added via block editor
+- [x] All 63 Playwright tests still pass (no regressions)
+- [x] Commit
 
 ## Phase 6: Testing & Documentation
 - [ ] Run Lighthouse on each template page — record scores

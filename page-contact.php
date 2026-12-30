@@ -40,6 +40,13 @@ foreach ( $errors as $error ) {
 	<div class="contact-page__inner">
 		<h1><?php the_title(); ?></h1>
 
+		<?php
+		$page_content = apply_filters( 'the_content', get_post()->post_content );
+		if ( trim( $page_content ) ) {
+			echo $page_content;
+		}
+		?>
+
 		<?php if ( $form_result['success'] ) : ?>
 			<div class="contact-form__status contact-form__status--success" role="alert">
 				<p><strong>Thank you!</strong> Your message has been received. We will get back to you shortly.</p>

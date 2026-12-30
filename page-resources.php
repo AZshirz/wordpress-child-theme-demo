@@ -32,6 +32,13 @@ if ( $faq_query->have_posts() ) {
 	<div class="resources-page__inner">
 		<h1><?php the_title(); ?></h1>
 
+		<?php
+		$page_content = apply_filters( 'the_content', get_post()->post_content );
+		if ( trim( $page_content ) ) {
+			echo $page_content;
+		}
+		?>
+
 		<?php if ( ! empty( $topics ) ) : ?>
 		<nav class="faq-filter" aria-label="Filter FAQs by topic">
 			<label for="faq-topic-filter" class="faq-filter__label">Filter by topic:</label>

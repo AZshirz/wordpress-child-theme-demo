@@ -12,6 +12,36 @@ require_once get_stylesheet_directory() . '/inc/cpt-faq.php';
 require_once get_stylesheet_directory() . '/inc/form-handler.php';
 
 /**
+ * Register block patterns.
+ */
+function twentytwentyfour_child_register_patterns() {
+	register_block_pattern_category( 'twentytwentyfour-child', array(
+		'label' => 'Child Theme Patterns',
+	) );
+
+	register_block_pattern(
+		'twentytwentyfour-child/alert-banner',
+		array(
+			'title'       => 'Alert Banner',
+			'description' => 'A dismissable alert banner with customizable message. Persists dismissal via localStorage.',
+			'categories'  => array( 'twentytwentyfour-child', 'featured' ),
+			'content'     => file_get_contents( get_stylesheet_directory() . '/patterns/alert-banner-content.html' ),
+		)
+	);
+
+	register_block_pattern(
+		'twentytwentyfour-child/bilingual-toggle',
+		array(
+			'title'       => 'Bilingual Toggle',
+			'description' => 'Content with English and alternate language versions, toggled by an accessible button.',
+			'categories'  => array( 'twentytwentyfour-child', 'featured' ),
+			'content'     => file_get_contents( get_stylesheet_directory() . '/patterns/bilingual-toggle-content.html' ),
+		)
+	);
+}
+add_action( 'init', 'twentytwentyfour_child_register_patterns' );
+
+/**
  * Enqueue parent and child theme styles.
  */
 function twentytwentyfour_child_enqueue_styles() {
@@ -39,6 +69,30 @@ function twentytwentyfour_child_enqueue_styles() {
 	);
 }
 add_action( 'wp_enqueue_scripts', 'twentytwentyfour_child_enqueue_styles' );
+
+/**
+ * Enqueue scripts for block patterns (loaded globally since patterns can appear on any page).
+ */
+function twentytwentyfour_child_enqueue_pattern_scripts() {
+	$version = wp_get_theme()->get( 'Version' );
+
+	wp_enqueue_script(
+		'twentytwentyfour-child-alert-banner',
+		get_stylesheet_directory_uri() . '/js/alert-banner.js',
+		array(),
+		$version,
+		true
+	);
+
+	wp_enqueue_script(
+		'twentytwentyfour-child-bilingual-toggle',
+		get_stylesheet_directory_uri() . '/js/bilingual-toggle.js',
+		array(),
+		$version,
+		true
+	);
+}
+add_action( 'wp_enqueue_scripts', 'twentytwentyfour_child_enqueue_pattern_scripts' );
 
 /**
  * Map block template slugs to PHP template files.

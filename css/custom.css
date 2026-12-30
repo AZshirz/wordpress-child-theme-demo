@@ -351,3 +351,94 @@
 	width: 1px;
 	overflow: hidden;
 }
+
+/* ============================================================
+   Alert Banner Pattern
+   ============================================================ */
+
+.alert-banner {
+	position: relative;
+	background-color: #fff3cd;
+	border: 1px solid #ffc107;
+	border-radius: 4px;
+	padding: 1rem 3rem 1rem 1.25rem;
+	margin-bottom: 1.5rem;
+}
+
+.alert-banner__message {
+	margin: 0;
+	color: #664d03;
+	font-weight: 500;
+}
+
+.alert-banner__close {
+	position: absolute;
+	top: 0.5rem;
+	right: 0.5rem;
+	background: none;
+	border: none;
+	font-size: 1.5rem;
+	line-height: 1;
+	padding: 0.25rem 0.5rem;
+	cursor: pointer;
+	color: #664d03;
+}
+
+.alert-banner__close:hover {
+	color: #332700;
+}
+
+.alert-banner__close:focus {
+	outline: 3px solid #005fcc;
+	outline-offset: 2px;
+}
+
+/* ============================================================
+   Bilingual Toggle Pattern
+   ============================================================ */
+
+.bilingual-toggle {
+	margin-bottom: 1.5rem;
+}
+
+.bilingual-toggle__controls {
+	margin-bottom: 1rem;
+}
+
+.bilingual-toggle__btn {
+	padding: 0.5rem 1.25rem;
+	font-size: 0.9375rem;
+	font-weight: 600;
+	color: #fff;
+	background-color: #005fcc;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+}
+
+.bilingual-toggle__btn:hover {
+	background-color: #004da6;
+}
+
+.bilingual-toggle__btn:focus {
+	outline: 3px solid #005fcc;
+	outline-offset: 2px;
+}
+
+.bilingual-toggle__btn[aria-pressed="true"] {
+	background-color: #004da6;
+}
+
+.bilingual-toggle__content {
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	padding: 1rem 1.25rem;
+}
+
+.bilingual-toggle__live-region {
+	position: absolute;
+	clip: rect( 0, 0, 0, 0 );
+	height: 1px;
+	width: 1px;
+	overflow: hidden;
+}
