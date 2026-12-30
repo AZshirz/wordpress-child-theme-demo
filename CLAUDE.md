@@ -56,6 +56,11 @@ twentytwentyfour-child/
 │   └── bilingual-toggle.js      # Language switching logic
 ├── css/
 │   └── custom.css               # All custom styles (imported via style.css or enqueued)
+├── tests/
+│   ├── staff-directory.spec.ts  # E2E: staff cards, filter, responsive grid
+│   ├── faq-accordion.spec.ts    # E2E: expand/collapse, keyboard, ARIA
+│   └── contact-form.spec.ts     # E2E: validation, submit, responsive
+├── playwright.config.ts         # Playwright config (Chromium, Firefox, WebKit)
 ├── assets/
 │   └── images/                  # Placeholder staff photos if needed
 ├── TASKS.md

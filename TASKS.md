@@ -1,7 +1,7 @@
 # Project Progress
 
 **Current phase:** Phase 5 (Reusable Block Patterns)
-**Last completed:** Phase 4 complete — contact form built, tested, and committed
+**Last completed:** Phase 4.5 complete — Playwright E2E tests passing across 3 browsers
 **Next action:** Build alert banner and bilingual toggle block patterns
 
 ---
@@ -48,6 +48,15 @@
 - [x] Sanitize inputs (sanitize_text_field, sanitize_email, wp_kses)
 - [x] Display success/error message after submission
 - [x] Test: submit empty, submit invalid email, submit valid
+- [x] Commit
+
+## Phase 4.5: Playwright Cross-Browser E2E Testing
+- [x] Install Playwright and browser engines (Chromium, Firefox, WebKit)
+- [x] Configure playwright.config.ts with LocalWP base URL
+- [x] Write staff-directory.spec.ts (cards render, filter, keyboard, responsive grid)
+- [x] Write faq-accordion.spec.ts (collapse/expand, Enter/Space, ARIA attributes)
+- [x] Write contact-form.spec.ts (empty submit, aria-describedby, valid submit, responsive)
+- [x] All 63 tests pass across 3 browsers
 - [x] Commit
 
 ## Phase 5: Reusable Block Patterns
