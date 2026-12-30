@@ -1,8 +1,8 @@
 # Project Progress
 
-**Current phase:** Phase 6 (Testing & Documentation)
-**Last completed:** Phase 6 — Lighthouse, axe, cross-browser audits complete; README filled in
-**Next action:** Final commit, push to GitHub
+**Current phase:** Complete
+**Last completed:** Phase 6 — all audits, README, final commit, pushed to GitHub
+**Repository:** https://github.com/AZshirz/wordpress-child-theme-demo
 
 ---
 
@@ -78,5 +78,5 @@
 - [x] Test in Chrome, Firefox, Safari (WebKit) — 63/63 Playwright tests pass
 - [x] Test at mobile / tablet / desktop widths — responsive breakpoints verified in E2E tests
 - [x] Write README.md with results: Lighthouse scores, axe results, cross-browser matrix
-- [ ] Final commit
-- [ ] Push to GitHub
+- [x] Final commit
+- [x] Push to GitHub
