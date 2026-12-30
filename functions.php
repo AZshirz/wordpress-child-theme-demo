@@ -8,6 +8,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 require_once get_stylesheet_directory() . '/inc/cpt-staff.php';
+require_once get_stylesheet_directory() . '/inc/cpt-faq.php';
 
 /**
  * Enqueue parent and child theme styles.
@@ -51,6 +52,7 @@ function twentytwentyfour_child_load_php_template( $template ) {
 
 	$php_templates = array(
 		'page-staff-directory' => 'page-staff-directory.php',
+		'page-resources'       => 'page-resources.php',
 	);
 
 	$page_template = get_page_template_slug();
@@ -69,10 +71,26 @@ add_filter( 'template_include', 'twentytwentyfour_child_load_php_template', 99 )
  * Enqueue page-specific scripts.
  */
 function twentytwentyfour_child_enqueue_scripts() {
-	if ( is_page() && get_page_template_slug() === 'page-staff-directory' ) {
+	if ( ! is_page() ) {
+		return;
+	}
+
+	$slug = get_page_template_slug();
+
+	if ( 'page-staff-directory' === $slug ) {
 		wp_enqueue_script(
 			'twentytwentyfour-child-staff-filter',
 			get_stylesheet_directory_uri() . '/js/staff-filter.js',
+			array(),
+			wp_get_theme()->get( 'Version' ),
+			true
+		);
+	}
+
+	if ( 'page-resources' === $slug ) {
+		wp_enqueue_script(
+			'twentytwentyfour-child-accordion',
+			get_stylesheet_directory_uri() . '/js/accordion.js',
 			array(),
 			wp_get_theme()->get( 'Version' ),
 			true

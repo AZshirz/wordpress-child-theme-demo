@@ -6,6 +6,11 @@
 			"name": "page-staff-directory",
 			"title": "Staff Directory",
 			"postTypes": [ "page" ]
+		},
+		{
+			"name": "page-resources",
+			"title": "Resources",
+			"postTypes": [ "page" ]
 		}
 	]
 }

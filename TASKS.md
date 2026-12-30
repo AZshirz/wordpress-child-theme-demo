@@ -1,8 +1,8 @@
 # Project Progress
 
-**Current phase:** Phase 3 (Resources / FAQ)
-**Last completed:** Phase 2 complete — staff directory built, tested, and committed
-**Next action:** Register faq CPT and build the Resources page template with accordion
+**Current phase:** Phase 4 (Contact Form)
+**Last completed:** Phase 3 complete — FAQ accordion built, tested, and committed
+**Next action:** Build contact form template with client + server validation
 
 ---
 
@@ -28,15 +28,15 @@
 - [ ] Commit
 
 ## Phase 3: Resources / FAQ (Custom Post Type + Accordion)
-- [ ] Register `faq` custom post type in inc/cpt-faq.php
-- [ ] Include cpt-faq.php from functions.php
-- [ ] Create 8-10 sample FAQ entries via WP Admin
-- [ ] Create page-resources.php template
-- [ ] Implement accordion with disclosure buttons in js/accordion.js
-- [ ] ARIA: aria-expanded, aria-controls on buttons; proper IDs on panels
-- [ ] Keyboard: Tab between items, Enter/Space to toggle (NO arrow keys)
-- [ ] Test screen reader announces expanded/collapsed state
-- [ ] Commit
+- [x] Register `faq` custom post type in inc/cpt-faq.php
+- [x] Include cpt-faq.php from functions.php
+- [x] Create 8-10 sample FAQ entries via WP Admin
+- [x] Create page-resources.php template
+- [x] Implement accordion with disclosure buttons in js/accordion.js
+- [x] ARIA: aria-expanded, aria-controls on buttons; proper IDs on panels
+- [x] Keyboard: Tab between items, Enter/Space to toggle (NO arrow keys)
+- [x] Test screen reader announces expanded/collapsed state
+- [x] Commit
 
 ## Phase 4: Contact Form (Client + Server Validation)
 - [ ] Create page-contact.php template with form markup

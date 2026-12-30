@@ -118,3 +118,133 @@
 	padding: 2rem;
 	color: #555;
 }
+
+/* ============================================================
+   Resources / FAQ Accordion
+   ============================================================ */
+
+.resources-page__inner {
+	max-width: 800px;
+	margin: 0 auto;
+	padding: 2rem 1rem;
+}
+
+.faq-filter {
+	margin-bottom: 2rem;
+}
+
+.faq-filter__label {
+	display: block;
+	margin-bottom: 0.5rem;
+	font-weight: 600;
+}
+
+.faq-filter__select {
+	padding: 0.5rem 1rem;
+	font-size: 1rem;
+	border: 2px solid #767676;
+	border-radius: 4px;
+	background-color: #fff;
+	min-width: 220px;
+}
+
+.faq-filter__select:focus {
+	outline: 3px solid #005fcc;
+	outline-offset: 2px;
+}
+
+.faq-accordion {
+	border-top: 1px solid #ddd;
+}
+
+.faq-item {
+	border-bottom: 1px solid #ddd;
+}
+
+.faq-item__heading {
+	margin: 0;
+	font-size: 1rem;
+}
+
+.faq-item__trigger {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%;
+	padding: 1rem 0.5rem;
+	border: none;
+	background: none;
+	font: inherit;
+	font-size: 1.0625rem;
+	font-weight: 600;
+	text-align: left;
+	cursor: pointer;
+	color: #1a1a1a;
+}
+
+.faq-item__trigger:hover {
+	background-color: #f5f5f5;
+}
+
+.faq-item__trigger:focus {
+	outline: 3px solid #005fcc;
+	outline-offset: -3px;
+}
+
+.faq-item__icon {
+	flex-shrink: 0;
+	width: 1.25rem;
+	height: 1.25rem;
+	margin-left: 1rem;
+	position: relative;
+}
+
+/* Plus/minus icon via CSS */
+.faq-item__icon::before,
+.faq-item__icon::after {
+	content: "";
+	position: absolute;
+	background: #444;
+	top: 50%;
+	left: 50%;
+	transform: translate( -50%, -50% );
+}
+
+.faq-item__icon::before {
+	width: 1rem;
+	height: 2px;
+}
+
+.faq-item__icon::after {
+	width: 2px;
+	height: 1rem;
+	transition: transform 0.2s ease;
+}
+
+.faq-item__trigger[aria-expanded="true"] .faq-item__icon::after {
+	transform: translate( -50%, -50% ) rotate( 90deg );
+	opacity: 0;
+}
+
+.faq-item__panel {
+	padding: 0 0.5rem 1rem;
+}
+
+.faq-item__content {
+	color: #333;
+	line-height: 1.6;
+}
+
+.faq-item__content p:first-child {
+	margin-top: 0;
+}
+
+.faq-item__content p:last-child {
+	margin-bottom: 0;
+}
+
+.faq-accordion__no-results {
+	text-align: center;
+	padding: 2rem;
+	color: #555;
+}
