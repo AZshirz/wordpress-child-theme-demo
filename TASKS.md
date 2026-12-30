@@ -1,8 +1,8 @@
 # Project Progress
 
-**Current phase:** Phase 4 (Contact Form)
-**Last completed:** Phase 3 complete — FAQ accordion built, tested, and committed
-**Next action:** Build contact form template with client + server validation
+**Current phase:** Phase 5 (Reusable Block Patterns)
+**Last completed:** Phase 4 complete — contact form built, tested, and committed
+**Next action:** Build alert banner and bilingual toggle block patterns
 
 ---
 
@@ -39,16 +39,16 @@
 - [x] Commit
 
 ## Phase 4: Contact Form (Client + Server Validation)
-- [ ] Create page-contact.php template with form markup
-- [ ] Fields: name, email, subject dropdown, message textarea, submit
-- [ ] Implement client-side validation in js/form-validation.js
-- [ ] aria-invalid on errored fields, aria-live region for error messages
-- [ ] Implement server-side processing in inc/form-handler.php
-- [ ] WordPress nonce verification (wp_nonce_field / wp_verify_nonce)
-- [ ] Sanitize inputs (sanitize_text_field, sanitize_email, wp_kses)
-- [ ] Display success/error message after submission
-- [ ] Test: submit empty, submit invalid email, submit valid
-- [ ] Commit
+- [x] Create page-contact.php template with form markup
+- [x] Fields: name, email, subject dropdown, message textarea, submit
+- [x] Implement client-side validation in js/form-validation.js
+- [x] aria-invalid on errored fields, aria-live region for error messages
+- [x] Implement server-side processing in inc/form-handler.php
+- [x] WordPress nonce verification (wp_nonce_field / wp_verify_nonce)
+- [x] Sanitize inputs (sanitize_text_field, sanitize_email, wp_kses)
+- [x] Display success/error message after submission
+- [x] Test: submit empty, submit invalid email, submit valid
+- [x] Commit
 
 ## Phase 5: Reusable Block Patterns
 - [ ] Register alert banner pattern in patterns/alert-banner.php

@@ -11,6 +11,11 @@
 			"name": "page-resources",
 			"title": "Resources",
 			"postTypes": [ "page" ]
+		},
+		{
+			"name": "page-contact",
+			"title": "Contact",
+			"postTypes": [ "page" ]
 		}
 	]
 }
