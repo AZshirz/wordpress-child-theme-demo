@@ -6,7 +6,8 @@ WordPress child theme portfolio project demonstrating CMS customization, PHP, Ja
 - **Parent theme:** Twenty Twenty-Four
 - **Text domain:** twentytwentyfour-child
 - **Local environment:** LocalWP
-- **Repository:** wordpress-child-theme-demo
+- **Repository:** [wordpress-child-theme-demo](https://github.com/AZshirz/wordpress-child-theme-demo)
+- **Status:** Complete (all 6 phases)
 - **Theme type:** Hybrid (block theme parent with classic PHP page templates in the child theme)
 
 ## Primary Objective
@@ -46,8 +47,8 @@ twentytwentyfour-child/
 │   ├── cpt-faq.php              # faq CPT registration
 │   └── form-handler.php         # Contact form processing (nonce, sanitize, validate)
 ├── patterns/
-│   ├── alert-banner.php         # Dismissable alert banner pattern
-│   └── bilingual-toggle.php     # EN/other language content toggle pattern
+│   ├── alert-banner-content.html  # Alert banner block markup (registered via functions.php)
+│   └── bilingual-toggle-content.html  # Bilingual toggle block markup (registered via functions.php)
 ├── js/
 │   ├── staff-filter.js          # Department filtering for staff directory
 │   ├── accordion.js             # FAQ accordion (disclosure button pattern)
@@ -70,6 +71,13 @@ twentytwentyfour-child/
 ## Custom Post Types
 - **staff_member**: Name, job title, department (taxonomy or meta), profile photo (featured image), optional bio. Queried by Staff Directory template.
 - **faq**: Question (title), answer (content), category/topic (taxonomy or meta). Queried by Resources template.
+
+## Testing
+- **E2E:** 63 Playwright tests across Chromium, Firefox, WebKit — all pass
+- **Accessibility:** Lighthouse 100 on all pages; axe-core 0 violations on all pages
+- **Tools:** Playwright, Lighthouse CLI, axe-core (all in devDependencies)
+- **Base URL:** `http://agency-portal.local` (LocalWP)
+- Run tests: `npx playwright test`
 
 ## Development Workflow
 1. Read this file before making changes.

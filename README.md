@@ -1,5 +1,7 @@
 # Twenty Twenty-Four Child Theme
 
+[![GitHub](https://img.shields.io/badge/repo-wordpress--child--theme--demo-blue)](https://github.com/AZshirz/wordpress-child-theme-demo)
+
 A responsive, accessible WordPress child theme built on Twenty Twenty-Four, demonstrating CMS customization, custom post types, reusable block patterns, and Section 508/WCAG 2.1 AA compliance.
 
 ## Features
